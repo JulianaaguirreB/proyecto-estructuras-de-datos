@@ -1,0 +1,69 @@
+# depslib dependency file v1.0
+1759866936 source:c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\main.cpp
+	<iostream>
+	<string>
+	<list>
+	<cctype>
+	"Sistema.h"
+	"Secuencia.h"
+
+1759866072 source:c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\src\base.cpp
+	"Base.h"
+
+1759866087 c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\include\base.h
+
+1756608092 c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\include\frecuencia.h
+
+1759865237 c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\include\secuencia.h
+	<string>
+	<list>
+	"Base.h"
+
+1756676982 source:c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\src\frecuencia.cpp
+	"Frecuencia.h"
+
+1759866673 source:c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\src\sistema.cpp
+	"Sistema.h"
+	<fstream>
+	<cctype>
+
+1756699383 c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\include\sistema .h
+	<string>
+	<list>
+	"Secuencia.h"
+	"Frecuencia.h"
+
+1759865230 source:c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\src\secuencia.cpp
+	"Secuencia.h"
+	"Base.h"
+	<string>
+	<list>
+
+1759866675 c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\include\sistema.h
+	<list>
+	<string>
+	"Secuencia.h"
+
+1759866011 source:c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\src\arbbin.cpp
+	"ArbBin.h"
+	"NodoH.h"
+	<iostream>
+
+1759865976 c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\include\arbbin.h
+	<iostream>
+
+1759784623 c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\include\nodoh.h
+
+1759865378 source:c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\src\huffman.cpp
+	"Huffman.h"
+	<string>
+	<list>
+	<iostream>
+
+1759865341 c:\users\santa\onedrive\escritorio\uni-javeriana\introduccion a la programacion\progrmacion\proyectoestructuras\include\huffman.h
+	<list>
+	<string>
+	<iostream>
+	"NodoH.h"
+	"ArbBin.h"
+
